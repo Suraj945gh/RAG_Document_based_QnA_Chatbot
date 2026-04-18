@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+backend/data/
+data/
+vectors_visualizer.html
+RAG Project.pdf

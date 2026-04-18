@@ -1,0 +1,34 @@
+GenAI Adaptation Exercise: Document -
+based Chatbot  
+Overview  
+Build a chatbot system that answers questions strictly from provided documents.  
+Time Limit:  4-6 hours
+ 
+Technical Requirements  
+Core Stack  
+● Backend API : FastAPI  
+● Frontend : Streamlit  
+● Vector Store : Choose one (Chroma, FAISS, or Pinecone)  
+● LLM: OpenAI GPT -3.5/4 or open -source alternative (Ollama/Hugging Face)  
+○ https://huggingface.co/meta -llama/Llama -3.1-8B-Instruct  
+○ https://huggingface.co/HuggingFaceH4/zephyr -7b-beta 
+○  
+● Embeddings : OpenAI embeddings or open -source (sentence -transformers)  
+○ fastembed  
+Functional Requirements  
+1. Document Processing Pipeline  
+● Accept PDF/TXT file uploads via Streamlit interface  
+2. RAG Query System  
+● Accept user questions via chat interface  
+● Use LLM to generate answers ONLY from retrieved context  
+● Critical : Return "I do not know" for out -of-scope questions  
+3. API Endpoints (FastAPI)  
+POST /upload -document    # Upload and process documents  
+POST /query             # Ask questions  
+GET /documents          # List uploaded documents  DELETE /documents/{id}  # Remove documents  
+ 
+4. Streamlit Interface  
+● Document upload section  
+● Chat interface with message history  
+● Document management (view/delete uploaded docs)  
+ 
